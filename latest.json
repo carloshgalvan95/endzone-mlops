@@ -10,7 +10,7 @@
     12
   ],
   "generated_at": "2026-11-24T21:58:26Z",
-  "results_updated_at": "2026-11-29T07:24:57Z",
+  "results_updated_at": "2026-11-29T23:07:53Z",
   "model_name": "workspace.nfl_dev.endzone_winprob",
   "model_version": "2@prod",
   "model_alias": "prod",
@@ -163,11 +163,14 @@
       "diff": -0.144578,
       "model_version": "2@prod",
       "generated_at": "2026-11-24T21:58:26Z",
-      "status": "scheduled",
+      "status": "final",
       "estimated_margin": 3.353988,
       "estimated_total": 40.734651,
       "estimated_home_points": 22.04432,
-      "estimated_away_points": 18.690331
+      "estimated_away_points": 18.690331,
+      "home_score": 28,
+      "away_score": 14,
+      "result": "home"
     },
     {
       "game_id": "2026_12_BAL_HOU",
@@ -179,11 +182,14 @@
       "diff": -0.057546,
       "model_version": "2@prod",
       "generated_at": "2026-11-24T21:58:26Z",
-      "status": "scheduled",
+      "status": "final",
       "estimated_margin": 6.247035,
       "estimated_total": 45.973593,
       "estimated_home_points": 26.110314,
-      "estimated_away_points": 19.863279
+      "estimated_away_points": 19.863279,
+      "home_score": 26,
+      "away_score": 23,
+      "result": "home"
     },
     {
       "game_id": "2026_12_LV_CLE",
@@ -227,11 +233,14 @@
       "diff": -0.056566,
       "model_version": "2@prod",
       "generated_at": "2026-11-24T21:58:26Z",
-      "status": "scheduled",
+      "status": "final",
       "estimated_margin": 9.053147,
       "estimated_total": 48.400962,
       "estimated_home_points": 28.727054,
-      "estimated_away_points": 19.673908
+      "estimated_away_points": 19.673908,
+      "home_score": 19,
+      "away_score": 9,
+      "result": "home"
     },
     {
       "game_id": "2026_12_NYG_IND",
@@ -243,11 +252,14 @@
       "diff": 0.129353,
       "model_version": "2@prod",
       "generated_at": "2026-11-24T21:58:26Z",
-      "status": "scheduled",
+      "status": "final",
       "estimated_margin": -2.585002,
       "estimated_total": 44.273106,
       "estimated_home_points": 20.844052,
-      "estimated_away_points": 23.429054
+      "estimated_away_points": 23.429054,
+      "home_score": 30,
+      "away_score": 34,
+      "result": "away"
     },
     {
       "game_id": "2026_12_NYJ_MIA",
@@ -259,11 +271,14 @@
       "diff": 0.171345,
       "model_version": "2@prod",
       "generated_at": "2026-11-24T21:58:26Z",
-      "status": "scheduled",
+      "status": "final",
       "estimated_margin": 0.940555,
       "estimated_total": 45.997994,
       "estimated_home_points": 23.469275,
-      "estimated_away_points": 22.528719
+      "estimated_away_points": 22.528719,
+      "home_score": 12,
+      "away_score": 23,
+      "result": "away"
     },
     {
       "game_id": "2026_12_SEA_SF",
@@ -291,11 +306,14 @@
       "diff": -0.028428,
       "model_version": "2@prod",
       "generated_at": "2026-11-24T21:58:26Z",
-      "status": "scheduled",
+      "status": "final",
       "estimated_margin": 14.239483,
       "estimated_total": 46.229327,
       "estimated_home_points": 30.234405,
-      "estimated_away_points": 15.994922
+      "estimated_away_points": 15.994922,
+      "home_score": 37,
+      "away_score": 20,
+      "result": "home"
     },
     {
       "game_id": "2026_12_WAS_ARI",
