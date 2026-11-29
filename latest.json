@@ -10,7 +10,7 @@
     12
   ],
   "generated_at": "2026-11-24T21:58:26Z",
-  "results_updated_at": "2026-11-27T18:22:15Z",
+  "results_updated_at": "2026-11-29T07:24:57Z",
   "model_name": "workspace.nfl_dev.endzone_winprob",
   "model_version": "2@prod",
   "model_alias": "prod",
@@ -144,11 +144,14 @@
       "diff": 0.115684,
       "model_version": "2@prod",
       "generated_at": "2026-11-24T21:58:26Z",
-      "status": "scheduled",
+      "status": "final",
       "estimated_margin": 0.962256,
       "estimated_total": 45.689066,
       "estimated_home_points": 23.325661,
-      "estimated_away_points": 22.363405
+      "estimated_away_points": 22.363405,
+      "home_score": 27,
+      "away_score": 5,
+      "result": "home"
     },
     {
       "game_id": "2026_12_ATL_MIN",
