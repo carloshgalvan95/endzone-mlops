@@ -10,7 +10,7 @@
     12
   ],
   "generated_at": "2026-11-24T21:58:26Z",
-  "results_updated_at": "2026-11-30T02:57:54Z",
+  "results_updated_at": "2026-11-30T08:07:16Z",
   "model_name": "workspace.nfl_dev.endzone_winprob",
   "model_version": "2@prod",
   "model_alias": "prod",
@@ -201,11 +201,14 @@
       "diff": -0.006095,
       "model_version": "2@prod",
       "generated_at": "2026-11-24T21:58:26Z",
-      "status": "scheduled",
+      "status": "final",
       "estimated_margin": 5.532588,
       "estimated_total": 44.081668,
       "estimated_home_points": 24.807128,
-      "estimated_away_points": 19.27454
+      "estimated_away_points": 19.27454,
+      "home_score": 13,
+      "away_score": 16,
+      "result": "away"
     },
     {
       "game_id": "2026_12_NE_LAC",
