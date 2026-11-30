@@ -10,7 +10,7 @@
     12
   ],
   "generated_at": "2026-11-24T21:58:26Z",
-  "results_updated_at": "2026-11-29T23:07:53Z",
+  "results_updated_at": "2026-11-30T02:57:54Z",
   "model_name": "workspace.nfl_dev.endzone_winprob",
   "model_version": "2@prod",
   "model_alias": "prod",
@@ -217,11 +217,14 @@
       "diff": -0.235349,
       "model_version": "2@prod",
       "generated_at": "2026-11-24T21:58:26Z",
-      "status": "scheduled",
+      "status": "final",
       "estimated_margin": -6.8123,
       "estimated_total": 43.237361,
       "estimated_home_points": 18.212531,
-      "estimated_away_points": 25.024831
+      "estimated_away_points": 25.024831,
+      "home_score": 10,
+      "away_score": 35,
+      "result": "away"
     },
     {
       "game_id": "2026_12_NO_CIN",
@@ -290,11 +293,14 @@
       "diff": 0.058362,
       "model_version": "2@prod",
       "generated_at": "2026-11-24T21:58:26Z",
-      "status": "scheduled",
+      "status": "final",
       "estimated_margin": 5.695296,
       "estimated_total": 48.311566,
       "estimated_home_points": 27.003431,
-      "estimated_away_points": 21.308135
+      "estimated_away_points": 21.308135,
+      "home_score": 20,
+      "away_score": 17,
+      "result": "home"
     },
     {
       "game_id": "2026_12_TEN_JAX",
@@ -325,11 +331,14 @@
       "diff": 0.191478,
       "model_version": "2@prod",
       "generated_at": "2026-11-24T21:58:26Z",
-      "status": "scheduled",
+      "status": "final",
       "estimated_margin": -2.193703,
       "estimated_total": 47.13062,
       "estimated_home_points": 22.468458,
-      "estimated_away_points": 24.662162
+      "estimated_away_points": 24.662162,
+      "home_score": 17,
+      "away_score": 27,
+      "result": "away"
     },
     {
       "game_id": "2026_12_CAR_TB",
