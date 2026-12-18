@@ -13,6 +13,7 @@
     15
   ],
   "generated_at": "2026-12-16T05:36:43Z",
+  "results_updated_at": "2026-12-18T15:12:32Z",
   "model_name": "workspace.nfl_dev.endzone_winprob",
   "model_version": "2@prod",
   "model_alias": "prod",
@@ -70,11 +71,14 @@
       "diff": 0.027779,
       "model_version": "2@prod",
       "generated_at": "2026-12-16T05:36:43Z",
-      "status": "scheduled",
+      "status": "final",
       "estimated_margin": -9.780142,
       "estimated_total": 47.440741,
       "estimated_home_points": 18.830299,
-      "estimated_away_points": 28.610441
+      "estimated_away_points": 28.610441,
+      "home_score": 21,
+      "away_score": 31,
+      "result": "away"
     },
     {
       "game_id": "2026_15_CHI_BUF",
