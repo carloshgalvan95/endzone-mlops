@@ -13,7 +13,7 @@
     15
   ],
   "generated_at": "2026-12-16T05:36:43Z",
-  "results_updated_at": "2026-12-18T15:12:32Z",
+  "results_updated_at": "2026-12-20T04:57:41Z",
   "model_name": "workspace.nfl_dev.endzone_winprob",
   "model_version": "2@prod",
   "model_alias": "prod",
@@ -90,11 +90,14 @@
       "diff": 0.030425,
       "model_version": "2@prod",
       "generated_at": "2026-12-16T05:36:43Z",
-      "status": "scheduled",
+      "status": "final",
       "estimated_margin": 4.273581,
       "estimated_total": 48.348496,
       "estimated_home_points": 26.311038,
-      "estimated_away_points": 22.037458
+      "estimated_away_points": 22.037458,
+      "home_score": 34,
+      "away_score": 28,
+      "result": "home"
     },
     {
       "game_id": "2026_15_SEA_PHI",
@@ -106,11 +109,14 @@
       "diff": 0.14477,
       "model_version": "2@prod",
       "generated_at": "2026-12-16T05:36:43Z",
-      "status": "scheduled",
+      "status": "final",
       "estimated_margin": -5.861815,
       "estimated_total": 43.126902,
       "estimated_home_points": 18.632543,
-      "estimated_away_points": 24.494359
+      "estimated_away_points": 24.494359,
+      "home_score": 17,
+      "away_score": 25,
+      "result": "away"
     },
     {
       "game_id": "2026_15_ATL_WAS",
