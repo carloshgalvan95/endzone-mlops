@@ -13,7 +13,7 @@
     15
   ],
   "generated_at": "2026-12-16T05:36:43Z",
-  "results_updated_at": "2026-12-21T00:44:47Z",
+  "results_updated_at": "2026-12-21T05:27:19Z",
   "model_name": "workspace.nfl_dev.endzone_winprob",
   "model_version": "2@prod",
   "model_alias": "prod",
@@ -242,11 +242,14 @@
       "diff": -0.213623,
       "model_version": "2@prod",
       "generated_at": "2026-12-16T05:36:43Z",
-      "status": "scheduled",
+      "status": "final",
       "estimated_margin": -0.844868,
       "estimated_total": 45.945808,
       "estimated_home_points": 22.55047,
-      "estimated_away_points": 23.395338
+      "estimated_away_points": 23.395338,
+      "home_score": 24,
+      "away_score": 27,
+      "result": "away"
     },
     {
       "game_id": "2026_15_IND_TEN",
