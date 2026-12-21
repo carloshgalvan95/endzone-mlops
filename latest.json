@@ -13,7 +13,7 @@
     15
   ],
   "generated_at": "2026-12-16T05:36:43Z",
-  "results_updated_at": "2026-12-20T23:33:10Z",
+  "results_updated_at": "2026-12-21T00:44:47Z",
   "model_name": "workspace.nfl_dev.endzone_winprob",
   "model_version": "2@prod",
   "model_alias": "prod",
@@ -204,11 +204,14 @@
       "diff": -0.052643,
       "model_version": "2@prod",
       "generated_at": "2026-12-16T05:36:43Z",
-      "status": "scheduled",
+      "status": "final",
       "estimated_margin": 3.689959,
       "estimated_total": 50.967405,
       "estimated_home_points": 27.328682,
-      "estimated_away_points": 23.638723
+      "estimated_away_points": 23.638723,
+      "home_score": 30,
+      "away_score": 23,
+      "result": "home"
     },
     {
       "game_id": "2026_15_DEN_LV",
@@ -220,11 +223,14 @@
       "diff": 0.035924,
       "model_version": "2@prod",
       "generated_at": "2026-12-16T05:36:43Z",
-      "status": "scheduled",
+      "status": "final",
       "estimated_margin": -5.484194,
       "estimated_total": 45.884349,
       "estimated_home_points": 20.200078,
-      "estimated_away_points": 25.684272
+      "estimated_away_points": 25.684272,
+      "home_score": 30,
+      "away_score": 31,
+      "result": "away"
     },
     {
       "game_id": "2026_15_DET_MIN",
@@ -328,11 +334,14 @@
       "diff": 0.189845,
       "model_version": "2@prod",
       "generated_at": "2026-12-16T05:36:43Z",
-      "status": "scheduled",
+      "status": "final",
       "estimated_margin": 1.422722,
       "estimated_total": 46.573579,
       "estimated_home_points": 23.998151,
-      "estimated_away_points": 22.575428
+      "estimated_away_points": 22.575428,
+      "home_score": 14,
+      "away_score": 35,
+      "result": "away"
     },
     {
       "game_id": "2026_15_NE_KC",
