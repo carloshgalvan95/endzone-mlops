@@ -13,7 +13,7 @@
     15
   ],
   "generated_at": "2026-12-16T05:36:43Z",
-  "results_updated_at": "2026-12-21T05:27:19Z",
+  "results_updated_at": "2026-12-22T14:38:05Z",
   "model_name": "workspace.nfl_dev.endzone_winprob",
   "model_version": "2@prod",
   "model_alias": "prod",
@@ -356,11 +356,14 @@
       "diff": -0.193914,
       "model_version": "2@prod",
       "generated_at": "2026-12-16T05:36:43Z",
-      "status": "scheduled",
+      "status": "final",
       "estimated_margin": 4.193318,
       "estimated_total": 48.090305,
       "estimated_home_points": 26.141811,
-      "estimated_away_points": 21.948494
+      "estimated_away_points": 21.948494,
+      "home_score": 20,
+      "away_score": 23,
+      "result": "away"
     }
   ]
 }
